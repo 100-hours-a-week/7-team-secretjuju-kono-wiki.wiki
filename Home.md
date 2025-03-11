@@ -7,7 +7,8 @@ Welcome to the 7-team-secretjuju-kono-wiki wiki!
 > - [서비스소개](https://github.com/project-raidho/raidho_FE/wiki/서비스_소개)<br/>
 > - [만든 사람들](https://github.com/project-raidho/raidho_FE/wiki/만든_사람들)<br/>
 > - [주요 기능](https://github.com/project-raidho/raidho_FE/wiki/주요_기능)<br/>
-🌏 기획<br/>
+
+🌏 기획
 - [API 명세서](https://github.com/project-raidho/raidho_FE/wiki/API명세서)<br/>
 - [컨포넌트 정보](https://github.com/project-raidho/raidho_FE/wiki/컨포넌트_정보)<br/>
 - [컨벤션룰](https://github.com/project-raidho/raidho_FE/wiki/컨벤션룰)<br/>
