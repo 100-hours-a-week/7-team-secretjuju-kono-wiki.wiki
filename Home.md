@@ -4,28 +4,28 @@ Welcome to the 7-team-secretjuju-kono-wiki wiki!
 🛫 프로젝트 기간 : 2025.03.10 ~
 
 🌏 소개
-> - [서비스 소개](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/서비스_소개)<br/>
-> - [만든 사람들](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/만든_사람들)<br/>
-> - [주요 기능](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/주요_기능)<br/>
+> - [서비스 소개](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/서비스-소개)<br/>
+> - [만든 사람들](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/만든-사람들)<br/>
+> - [주요 기능](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/주요-기능)<br/>
 
 🌏 기획
 > - [API 명세서](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/API명세서)<br/>
-> - [컨포넌트 정보](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/컨포넌트_정보)<br/>
+> - [컨포넌트 정보](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/컨포넌트-정보)<br/>
 > - [컨벤션룰](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/컨벤션룰)<br/>
 
 🌏 아키텍처<br/>
-> - [아키텍처 이미지](https://github.com/project-raidho/raidho_FE/wiki/아키텍처_이미지)<br/>
-> - [기술적 의사결정](https://github.com/project-raidho/raidho_FE/wiki/기술적_의사결정)<br/>
+> - [아키텍처 이미지](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/아키텍처-이미지)<br/>
+> - [기술적 의사결정](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/기술적-의사결정)<br/>
 
 🌏 일정<br/>
-> - [개발 주요 일정](https://github.com/project-raidho/raidho_FE/wiki/개발_주요_일정)<br/>
-> - [개발 타임라인](https://github.com/project-raidho/raidho_FE/wiki/개발_타임라인)<br/>
+> - [개발 주요 일정](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/개발-주요-일정)<br/>
+> - [개발 타임라인](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/개발-타임라인)<br/>
 
 🌏 트러블슈팅<br/>
-> - [1. 최근검색기록](https://github.com/project-raidho/raidho_FE/wiki/최근검색기록)<br/>
-> - [2. 이미지 리사이징](https://github.com/project-raidho/raidho_FE/wiki/이미지_리사이징)<br/>
-> - [3. axios 인스턴스 문제](https://github.com/project-raidho/raidho_FE/wiki/axios_인스턴스 문제)<br/>
-> - [4. 실시간 채팅](https://github.com/project-raidho/raidho_FE/wiki/실시간_채팅)<br/>
+> - [1. 최근검색기록](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/최근검색기록)<br/>
+> - [2. 이미지 리사이징](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/이미지-리사이징)<br/>
+> - [3. axios 인스턴스 문제](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/axios-인스턴스-문제)<br/>
+> - [4. 실시간 채팅](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/실시간-채팅)<br/>
 
 🌏 기능<br/>
 > - [이미지 편집](https://github.com/project-raidho/raidho_FE/wiki/%EC%9D%B4%EB%AF%B8%EC%A7%80-%ED%8E%B8%EC%A7%91)<br/>
