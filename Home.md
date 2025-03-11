@@ -7,7 +7,7 @@ Welcome to the 7-team-secretjuju-kono-wiki wiki!
 > - [서비스 소개](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/서비스-소개)<br/>
 > - [만든 사람들](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/만든-사람들)<br/>
 > - [주요 기능](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/주요-기능)<br/>
-> - [BE폴더 구조(https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/BE폴더-구조)<br/>
+> - [BE폴더 구조](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/BE폴더-구조)<br/>
 
 🌏 기획
 > - [API 명세서](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/API명세서)<br/>
