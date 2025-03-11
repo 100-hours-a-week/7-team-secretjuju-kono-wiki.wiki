@@ -1,7 +1,7 @@
 Welcome to the 7-team-secretjuju-kono-wiki wiki!
 
 ## KONO 코노 FrontEnd
-🛫 프로젝트 기간 : 2025.03.10 - 2025.05.03
+🛫 프로젝트 기간 : 2025.03.10 ~
 
 🌏 소개
 > - [서비스 소개](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/서비스_소개)<br/>
