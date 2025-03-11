@@ -4,16 +4,16 @@ Welcome to the 7-team-secretjuju-kono-wiki wiki!
 🛫 프로젝트 기간 : 2025.03.10 - 2025.05.03
 
 🌏 소개
-- [서비스소개](https://github.com/project-raidho/raidho_FE/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4%EC%86%8C%EA%B0%9C)<br/>
-- [만든 사람들](https://github.com/project-raidho/raidho_FE/wiki/%EB%A7%8C%EB%93%A0-%EC%82%AC%EB%9E%8C%EB%93%A4)<br/>
-- [주요 기능](https://github.com/project-raidho/raidho_FE/wiki/%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5)<br/>
+- [서비스소개](https://github.com/project-raidho/raidho_FE/wiki/서비스소개)<br/>
+- [만든 사람들](https://github.com/project-raidho/raidho_FE/wiki/만든_사람들)<br/>
+- [주요 기능](https://github.com/project-raidho/raidho_FE/wiki/주요_기능)<br/>
 🌏 기획<br/>
-- [API 명세서](https://github.com/project-raidho/raidho_FE/wiki/api-%EB%AA%85%EC%84%B8%EC%84%9C)<br/>
-- [컨포넌트 정보](https://github.com/project-raidho/raidho_FE/wiki/%EC%BB%A8%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%A0%95%EB%B3%B4)<br/>
-- [컨벤션룰](https://github.com/project-raidho/raidho_FE/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98%EB%A3%B0)<br/>
+- [API 명세서](https://github.com/project-raidho/raidho_FE/wiki/API명세서)<br/>
+- [컨포넌트 정보](https://github.com/project-raidho/raidho_FE/wiki/컨포넌트_정보)<br/>
+- [컨벤션룰](https://github.com/project-raidho/raidho_FE/wiki/컨벤션룰)<br/>
 🌏 아키텍처<br/>
-- [아키텍처 이미지](https://github.com/project-raidho/raidho_FE/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EC%9D%B4%EB%AF%B8%EC%A7%80)<br/>
-- [기술적 의사결정](https://github.com/project-raidho/raidho_FE/wiki/%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95)<br/>
+- [아키텍처 이미지](https://github.com/project-raidho/raidho_FE/wiki/아키텍처_이미지)<br/>
+- [기술적 의사결정](https://github.com/project-raidho/raidho_FE/wiki/기술적_의사결정)<br/>
 🌏 일정<br/>
 - [개발 주요 일정](https://github.com/project-raidho/raidho_FE/wiki/%EA%B0%9C%EB%B0%9C-%EC%A3%BC%EC%9A%94-%EC%9D%BC%EC%A0%95)<br/>
 - [개발 타임라인](https://github.com/project-raidho/raidho_FE/wiki/%EA%B0%9C%EB%B0%9C-%ED%83%80%EC%9E%84%EB%9D%BC%EC%9D%B8)<br/>
