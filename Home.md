@@ -5,13 +5,13 @@ Welcome to the 7-team-secretjuju-kono-wiki wiki!
 
 🌏 소개
 > - [서비스 소개](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/서비스_소개)<br/>
-> - [만든 사람들](https://github.com/project-raidho/raidho_FE/wiki/만든_사람들)<br/>
-> - [주요 기능](https://github.com/project-raidho/raidho_FE/wiki/주요_기능)<br/>
+> - [만든 사람들](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/만든_사람들)<br/>
+> - [주요 기능](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/주요_기능)<br/>
 
 🌏 기획
-> - [API 명세서](https://github.com/project-raidho/raidho_FE/wiki/API명세서)<br/>
-> - [컨포넌트 정보](https://github.com/project-raidho/raidho_FE/wiki/컨포넌트_정보)<br/>
-> - [컨벤션룰](https://github.com/project-raidho/raidho_FE/wiki/컨벤션룰)<br/>
+> - [API 명세서](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/API명세서)<br/>
+> - [컨포넌트 정보](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/컨포넌트_정보)<br/>
+> - [컨벤션룰](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/컨벤션룰)<br/>
 
 🌏 아키텍처<br/>
 > - [아키텍처 이미지](https://github.com/project-raidho/raidho_FE/wiki/아키텍처_이미지)<br/>
