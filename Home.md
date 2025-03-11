@@ -22,7 +22,7 @@ Welcome to the 7-team-secretjuju-kono-wiki wiki!
 > - [개발 타임라인](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/개발-타임라인)<br/>
 
 🌏 트러블슈팅<br/>
-> - [1. 최근검색기록](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/최근검색기록)<br/>
+> - [1. 최근검색기록](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/최근검색-기록)<br/>
 > - [2. 이미지 리사이징](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/이미지리사이징)<br/>
 > - [3. axios 인스턴스 문제](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/axios-인스턴스-문제)<br/>
 > - [4. 실시간 채팅](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/실시간-채팅)<br/>
