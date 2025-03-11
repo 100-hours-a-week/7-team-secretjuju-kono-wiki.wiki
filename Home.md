@@ -31,7 +31,7 @@ Welcome to the 7-team-secretjuju-kono-wiki wiki!
 > - [이미지 편집](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/%EC%9D%B4%EB%AF%B8%EC%A7%80-%ED%8E%B8%EC%A7%91)<br/>
 > - [채팅](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/채팅)<br/>
 > - [무한스크롤](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/무한스크롤)<br/>
-> - [[태그 검색(최근검색기록)](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/%ED%83%9C%EA%B7%B8_%EA%B2%80%EC%83%89)<br/>
+> - [태그 검색(최근검색기록)](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/%ED%83%9C%EA%B7%B8_%EA%B2%80%EC%83%89)<br/>
 > - [유효성 검사](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/%EC%9C%A0%ED%9A%A8%EC%84%B1-%EA%B2%80%EC%82%AC)<br/>
 > - [반응형](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/%EB%B0%98%EC%9D%91%ED%98%95)<br/>
 
