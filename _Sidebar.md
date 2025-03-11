@@ -12,3 +12,19 @@
 ## 아키텍처
 * [아키텍처 이미지](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/아키텍처_이미지)
 * [기술적 의사결정](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/기술적_의사결정)
+
+## 아키텍처
+* [아키텍처 이미지](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/아키텍처_이미지)
+* [기술적 의사결정](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/기술적_의사결정)
+
+## 아키텍처
+* [아키텍처 이미지](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/아키텍처_이미지)
+* [기술적 의사결정](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/기술적_의사결정)
+
+## 아키텍처
+* [아키텍처 이미지](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/아키텍처_이미지)
+* [기술적 의사결정](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/기술적_의사결정)
+
+## 아키텍처
+* [아키텍처 이미지](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/아키텍처_이미지)
+* [기술적 의사결정](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/기술적_의사결정)
