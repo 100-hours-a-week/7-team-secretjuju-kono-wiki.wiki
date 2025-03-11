@@ -18,14 +18,14 @@ Welcome to the 7-team-secretjuju-kono-wiki wiki!
 > - [기술적 의사결정](https://github.com/project-raidho/raidho_FE/wiki/기술적_의사결정)<br/>
 
 🌏 일정<br/>
-> - [개발 주요 일정](https://github.com/project-raidho/raidho_FE/wiki/%EA%B0%9C%EB%B0%9C-%EC%A3%BC%EC%9A%94-%EC%9D%BC%EC%A0%95)<br/>
-> - [개발 타임라인](https://github.com/project-raidho/raidho_FE/wiki/%EA%B0%9C%EB%B0%9C-%ED%83%80%EC%9E%84%EB%9D%BC%EC%9D%B8)<br/>
+> - [개발 주요 일정](https://github.com/project-raidho/raidho_FE/wiki/개발_주요_일정)<br/>
+> - [개발 타임라인](https://github.com/project-raidho/raidho_FE/wiki/개발_타임라인)<br/>
 
 🌏 트러블슈팅<br/>
-> - [1. 최근검색기록](https://github.com/project-raidho/raidho_FE/wiki/1.-%EC%B5%9C%EA%B7%BC%EA%B2%80%EC%83%89%EA%B8%B0%EB%A1%9D)<br/>
-> - [2. 이미지 리사이징](https://github.com/project-raidho/raidho_FE/wiki/2.-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EB%A6%AC%EC%82%AC%EC%9D%B4%EC%A7%95)<br/>
-> - [3. axios 인스턴스 문제](https://github.com/project-raidho/raidho_FE/wiki/3.-axios-%EC%9D%B8%EC%8A%A4%ED%84%B4%EC%8A%A4-%EB%AC%B8%EC%A0%9C)<br/>
-> - [4. 실시간 채팅](https://github.com/project-raidho/raidho_FE/wiki/4.-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%B1%84%ED%8C%85)<br/>
+> - [1. 최근검색기록](https://github.com/project-raidho/raidho_FE/wiki/최근검색기록)<br/>
+> - [2. 이미지 리사이징](https://github.com/project-raidho/raidho_FE/wiki/이미지_리사이징)<br/>
+> - [3. axios 인스턴스 문제](https://github.com/project-raidho/raidho_FE/wiki/axios_인스턴스 문제)<br/>
+> - [4. 실시간 채팅](https://github.com/project-raidho/raidho_FE/wiki/실시간_채팅)<br/>
 
 🌏 기능<br/>
 > - [이미지 편집](https://github.com/project-raidho/raidho_FE/wiki/%EC%9D%B4%EB%AF%B8%EC%A7%80-%ED%8E%B8%EC%A7%91)<br/>
