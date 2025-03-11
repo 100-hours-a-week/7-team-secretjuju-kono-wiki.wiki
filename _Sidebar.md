@@ -14,17 +14,9 @@
 * [기술적 의사결정](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/기술적_의사결정)
 
 ## 일정
-* [아키텍처 이미지](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/아키텍처_이미지)
-* [기술적 의사결정](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/기술적_의사결정)
+* [개발 주요 일정](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/개발_주요_일정)
+* [개발 타임라인](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/개발_타임라인)
 
 ## 트러블슈팅
-* [아키텍처 이미지](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/아키텍처_이미지)
-* [기술적 의사결정](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/기술적_의사결정)
-
-## 아키텍처
-* [아키텍처 이미지](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/아키텍처_이미지)
-* [기술적 의사결정](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/기술적_의사결정)
-
-## 아키텍처
-* [아키텍처 이미지](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/아키텍처_이미지)
-* [기술적 의사결정](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/기술적_의사결정)
+* [1.최근검색 기록](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/최근검색_기록)
+* [2. 이미지리사이징](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/이미지리사이징)
