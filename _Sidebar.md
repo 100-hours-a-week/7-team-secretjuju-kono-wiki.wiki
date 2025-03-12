@@ -3,7 +3,7 @@
 * [서비스 소개](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/서비스-소개)
 * [만든 사람들](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/만든-사람들)
 * [주요 기능](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/주요-기능)
-
+* [BE 폴더구조](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/BE%ED%8F%B4%EB%8D%94-%EA%B5%AC%EC%A1%B0)
 ## 기획
 * [api 명세서](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/API%EB%AA%85%EC%84%B8%EC%84%9C)
 * [컨포넌트 정보](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/컨포넌트-정보)
