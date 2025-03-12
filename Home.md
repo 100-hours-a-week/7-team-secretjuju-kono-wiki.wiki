@@ -5,7 +5,7 @@
 
 ---
 
-## 📌 **🔔 소개**
+## **🔔 소개**
 - [🚀 서비스 소개](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/서비스-소개)
 - [👨‍💻 만든 사람들](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/만든-사람들)
 - [✨ 주요 기능](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/주요-기능)
@@ -13,26 +13,26 @@
 
 ---
 
-## 📌 **🛠 기획**
+## **🛠 기획**
 - [📜 API 명세서](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/API명세서)
 - [🧩 컨포넌트 정보](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/컨포넌트-정보)
 - [📏 컨벤션 룰](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/컨벤션룰)
 
 ---
 
-## 📌 **🏛 아키텍처**
+## **🏛 아키텍처**
 - [🖼 아키텍처 이미지](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/아키텍처-이미지)
 - [🧐 기술적 의사결정](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/기술적-의사결정)
 
 ---
 
-## 📌 **📅 일정**
+## **📅 일정**
 - [📆 개발 주요 일정](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/개발-주요-일정)
 - [📊 개발 타임라인](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/개발-타임라인)
 
 ---
 
-## 📌 **🚧 트러블슈팅**
+## **🚧 트러블슈팅**
 > 개발 중 발생한 문제와 해결 방법을 기록합니다.
 
 - [🔍 최근 검색 기록 문제](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/최근검색-기록)
@@ -42,7 +42,7 @@
 
 ---
 
-## 📌 **🚀 기능**
+## **🚀 기능**
 - [🖼 이미지 편집](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/이미지-편집)
 - [💬 채팅 기능](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/채팅)
 - [🔄 무한스크롤](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/무한스크롤)
@@ -52,7 +52,7 @@
 
 ---
 
-## 📌 **🛠 모듈화**
+## **🛠 모듈화**
 > 재사용 가능한 컴포넌트 및 기능들
 
 - [🖥 커스텀 모달](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/커스텀-모달)
@@ -64,7 +64,7 @@
 
 ---
 
-## 📌 **🎤 프로젝트 소감**
+## **🎤 프로젝트 소감**
 > 프로젝트 진행 중 느낀 점을 기록합니다.  
 > [📝 소감 보러가기](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/소감)
 
