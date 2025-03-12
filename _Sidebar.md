@@ -7,7 +7,7 @@
 ## 기획
 * [api 명세서](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/API%EB%AA%85%EC%84%B8%EC%84%9C)
 * [컨포넌트 정보](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/컨포넌트-정보)
-* [컨벤션룰](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/컨벤션툴)
+* [컨벤션룰](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/컨벤션룰)
 
 ## 아키텍처
 * [아키텍처 이미지](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/아키텍처-이미지)
