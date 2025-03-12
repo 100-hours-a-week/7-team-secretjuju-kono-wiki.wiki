@@ -12,7 +12,7 @@ Welcome to the 7-team-secretjuju-kono-wiki wiki!
 💰 기획
 > - [API 명세서](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/API명세서)<br/>
 > - [컨포넌트 정보](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/컨포넌트-정보)<br/>
-> - [컨벤션룰](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/컨벤션툴)<br/>
+> - [컨벤션룰](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/컨벤션룰)<br/>
 
 💰 아키텍처<br/>
 > - [아키텍처 이미지](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/아키텍처-이미지)<br/>
