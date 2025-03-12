@@ -15,7 +15,7 @@
 
 ## 일정
 * [개발 주요 일정](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/개발-주요-일정)
-* [개발 타임라인](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/개발-타임라인)
+* [마일스톤](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/마일스톤)
 
 ## 트러블슈팅
 * [1.최근검색 기록](https://github.com/100-hours-a-week/7-team-secretjuju-kono-wiki/wiki/최근검색-기록)
