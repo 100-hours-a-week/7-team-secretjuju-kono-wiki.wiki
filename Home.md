@@ -1,4 +1,4 @@
-# 🎉 Welcome to the **7-team-secretjuju-kono-wiki** 🎉
+# 🎉 Welcome to KONO's wiki** 🎉
 
 > **KONO 코노 FrontEnd 프로젝트**  
 > 📅 **프로젝트 기간:** 2025.03.10 ~
